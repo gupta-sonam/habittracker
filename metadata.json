@@ -1,0 +1,5 @@
+{
+  "name": "HabitQuest",
+  "description": "A gamified, Duolingo-inspired habit tracker with dynamic categories, streaks, and personalized AI motivation.",
+  "requestFramePermissions": []
+}
